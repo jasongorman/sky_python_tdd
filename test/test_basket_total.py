@@ -1,11 +1,7 @@
 import unittest
 
 from src.basket import Basket
-
-
-class Item:
-    def __init__(self, price, quantity):
-        pass
+from src.item import Item
 
 
 class TestBasketTotal(unittest.TestCase):
